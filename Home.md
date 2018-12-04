@@ -1,7 +1,7 @@
 Tiimiliikmed on mina.
-Veebilehe eesmärk selgub lähiajal
+Veebilehe eesmärk on selgunud
 
 Siiani esinenud probleemid:
-* kuidas teha nii, et tabide rida katab terve lehe pikkuse ära
-* kust võtta mõistlik idee 
-* teine klikk võiks tabi kinni panna, aga ei oska veel nii teha
+* kuidas teha nii, et tabide rida katab terve lehe pikkuse ära - lahendatud
+* kust võtta mõistlik idee - olemas
+* teine klikk võiks tabi kinni panna - ei olnud vaja
